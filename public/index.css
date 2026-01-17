@@ -1,0 +1,99 @@
+body {
+    font-family: Arial;
+    background-color: #424549;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    margin: 10px 0;
+}
+
+#login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#login input {
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    width: 30%;
+    margin: 5px 0;
+}
+
+#login button {
+    background-color: #7289da;
+    border-radius: 5px;
+    padding: 7px;
+    width: 15%;
+    margin-top: 5px;
+}
+
+#login button:hover {
+    background-color: #5371df;
+}
+
+#chat {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 95%;
+    margin: 0 auto;
+}
+
+#messaggi {
+    height: calc(100vh - 140px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    word-wrap: break-word;
+    background-color: #3d4043;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+#messaggi div{
+    word-wrap: break-word;
+}
+
+#messaggi .notifica {
+    font-weight: bold;
+    color: #f5c518;
+    text-align: center;
+}
+
+#container {
+    display: flex;
+    gap: 5px;
+    padding: 10px;
+    background-color: #424549;
+}
+
+#msgBox {
+    flex: 1;
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+#invia {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: #3e8e7e;
+    color: white;
+    cursor: pointer;
+}
+
+#invia:hover {
+    background-color: #36a28c;
+}
